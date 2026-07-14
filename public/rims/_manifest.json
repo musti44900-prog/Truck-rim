@@ -1,0 +1,51 @@
+[
+  {
+    "ok": true,
+    "asin": "B0CJ1YB881",
+    "filename": "B0CJ1YB881.jpg",
+    "bytes": 100320,
+    "src": "https://cdn.shopify.com/s/files/1/0264/8748/8535/files/rt112_6la1_gunmetal_001.jpg"
+  },
+  {
+    "ok": true,
+    "asin": "B0CC721NHC",
+    "filename": "B0CC721NHC.jpg",
+    "bytes": 101898,
+    "src": "https://cdn.shopify.com/s/files/1/0264/8748/8535/products/rt113_a1_6holes_black_001.jpg"
+  },
+  {
+    "ok": true,
+    "asin": "B08VPXPNDS",
+    "filename": "B08VPXPNDS.jpg",
+    "bytes": 101672,
+    "src": "https://cdn.shopify.com/s/files/1/0606/6556/1148/files/FR76-22090-6135-44C-1_dce5b9d1-2640-4353-8fbc-5aed88ee2cd3.jpg"
+  },
+  {
+    "ok": true,
+    "asin": "B0BYTLR9JY",
+    "filename": "B0BYTLR9JY.jpg",
+    "bytes": 111970,
+    "src": "https://cdn.shopify.com/s/files/1/0264/8748/8535/products/rt107_a1gunmetal_001.jpg"
+  },
+  {
+    "ok": true,
+    "asin": "B07YM3RH1P",
+    "filename": "B07YM3RH1P.jpg",
+    "bytes": 97694,
+    "src": "https://cdn.shopify.com/s/files/1/0606/6556/1148/files/CV32-20090-6550-28B-1_4fc31c7f-3d70-4cdc-ab97-ff22a049602f.jpg"
+  },
+  {
+    "ok": true,
+    "asin": "B08YKCW1BB",
+    "filename": "B08YKCW1BB.jpg",
+    "bytes": 79190,
+    "src": "https://cdn.shopify.com/s/files/1/0606/6556/1148/files/CV44-20090-6550-24MB-1_fda6bc12-9a89-40b0-8f22-c81e6444a99c.jpg"
+  },
+  {
+    "ok": true,
+    "asin": "B00I8KEMQ2",
+    "filename": "B00I8KEMQ2.jpg",
+    "bytes": 35572,
+    "src": "https://cdn.shopify.com/s/files/1/0606/6556/1148/files/CV94-20085-6550-31C-1_cf0166b8-e687-4861-b5a5-617c0169c2bf.jpg"
+  }
+]
